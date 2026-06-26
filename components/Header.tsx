@@ -34,7 +34,7 @@ export default function Header() {
     >
       <div className="section-container flex items-center justify-between h-16 lg:h-[72px]">
         <a href="#home" className="flex items-center gap-2.5">
-          <div className="w-[60px] h-[60px] rounded-full flex items-center justify-center">
+          <div className="w-[155px] h-[60px] rounded-full flex items-center justify-center">
             <img src="/images/logo.webp" alt="Breadlines Heroes" className="object-contain h-full w-full" />
           </div>
         </a>

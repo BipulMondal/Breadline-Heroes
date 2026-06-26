@@ -5,21 +5,22 @@ import Image from 'next/image'
 import { Check, Package } from 'lucide-react'
 
 const rationItems = [
-  'Rice — 5 kg',
-  'Wheat Flour — 5 kg',
-  'Potatoes — 2 kg',
-  'Pulses — 1 kg',
-  'Mustard Oil — 1 L',
+  'Chilli Powder — 100 g',
+  'Turmeric Powder — 100 g',
+  'Soya Chunks — 1 kg (1 Packet)',
+  'Red Lentils (Musur Dal) — 1 kg',
+  'Cumin Seeds — 100 g',
+  'Five-Spice Blend (Panch Phoron) — 100 g',
+  'All-Purpose Flour (Maida) — 3 kg',
   'Sugar — 1 kg',
-  'Salt — 500 g',
-  'Biscuits — 200 g',
-  'Baby food — 400 g',
-  'Milk powder — 500 g',
-  'Soap & hygiene items',
+  'Biscuits — 1 Packet',
+  'Puffed Rice (Muri) — 1 kg',
+  'Chanachur (Spicy Mix) — 500 g (1 Packet)',
+  'Potatoes — 2 kg',
 ]
 
 const steps = [
-  { step: '01', title: 'Team contributes', desc: 'Each member sends their share via UPI before the 5th of every month.' },
+  { step: '01', title: 'Team contributes', desc: 'Each member sends their share via UPI before the 10th of every month.' },
   { step: '02', title: 'We buy in bulk', desc: 'Two volunteers purchase ration from wholesale mandi at best rates.' },
   { step: '03', title: 'Pack the kits', desc: 'We pack identical kits — one kit feeds a family of 4–5 for a month.' },
   { step: '04', title: 'Deliver personally', desc: 'Team members drive to villages and hand kits directly to families.' },
@@ -50,7 +51,7 @@ export default function WhatWeDo() {
           className="relative rounded-3xl overflow-hidden mb-12 h-56 sm:h-72 lg:h-80"
         >
           <Image
-            src="/images/distribution.jpg"
+            src="/images/ration.webp"
             alt="Volunteers handing food items to families during a ration distribution drive"
             fill
             sizes="100vw"
@@ -76,7 +77,7 @@ export default function WhatWeDo() {
               </div>
               <h3 className="heading-md">Monthly Ration Kit</h3>
             </div>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <ul className="grid grid-cols-1 gap-6 ml-[17px]">
               {rationItems.map((item, i) => (
                 <li key={i} className="flex items-center gap-2.5 text-sm text-royal-500">
                   <div className="w-5 h-5 rounded-full bg-royal flex items-center justify-center flex-shrink-0">

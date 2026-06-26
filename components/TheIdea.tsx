@@ -4,10 +4,10 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 
 const stats = [
-  { value: '12,500+', label: 'Families Reached' },
-  { value: '35+', label: 'Villages Covered' },
-  { value: '48', label: 'Team Members' },
-  { value: '0%', label: 'Admin Overhead' },
+  { value: '30', label: 'Families Reached' },
+  { value: '5', label: 'Villages Covered' },
+  { value: '20', label: 'Team Members' },
+  // { value: '0%', label: 'Admin Overhead' },
 ]
 
 export default function TheIdea() {
@@ -56,7 +56,7 @@ export default function TheIdea() {
           >
             <div className="relative h-56 sm:h-64 lg:h-full min-h-[240px]">
               <Image
-                src="/images/family-kit.jpg"
+                src="/images/ration.webp"
                 alt="A family in their home with the monthly ration supplies we delivered"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -84,7 +84,7 @@ export default function TheIdea() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {stats.map((stat, index) => (
             <motion.div
               key={index}
