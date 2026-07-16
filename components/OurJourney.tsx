@@ -18,7 +18,7 @@ const milestones = [
     title: 'More villages, more hands',
     image: '/images/distribution.jpg',
     alt: 'Food items being handed to families during a distribution drive',
-    stats: ['24 Team Members', '12 Villages', '800 Families'],
+    stats: ['12 Team Members', '6 Villages', '100 Families'],
     story:
       'Word spread through WhatsApp and office groups. Colleagues joined, contributions grew, and we started covering villages in Nadia, Murshidabad, and Hooghly districts of West Bengal.',
   },
@@ -27,7 +27,7 @@ const milestones = [
     title: 'A self-sustaining team',
     image: '/images/family-kit.jpg',
     alt: 'A family with their monthly ration kit at home',
-    stats: ['48 Team Members', '35+ Villages', '12,500+ Families'],
+    stats: ['19 Team Members', '15+ Villages', '150 Families'],
     story:
       'We now run monthly drives across West Bengal. Every rupee is tracked. Every family is known by name. We are not an organisation — we are neighbours who chose to act.',
   },

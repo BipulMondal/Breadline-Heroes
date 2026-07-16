@@ -16,7 +16,9 @@ const rationItems = [
   'Biscuits — 1 Packet',
   'Puffed Rice (Muri) — 1 kg',
   'Chanachur (Spicy Mix) — 500 g (1 Packet)',
-  'Potatoes — 2 kg',
+  'Potatoes — 3 kg',
+  'Masterd oil — 2 litre',
+  'Refined Oil —  500 ml',
 ]
 
 const steps = [
